@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little House Studio | Linocut Prints</title>
+  <meta name="description" content="Little House Studio: hand-carved, hand-printed linocut prints.">
+
+  <!-- Link previews (shown when the URL is shared) -->
+  <meta property="og:title" content="Little House Studio">
+  <meta property="og:description" content="• Canadiana • Nature • Motherhood •">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon: simple brick-red tile. Swap for the logo later. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239c3b2b'/%3E%3Crect x='6' y='6' width='20' height='4' fill='%23161414'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --brick: #9c3b2b;
+      --brick-dark: #82301f;
+      --cream: #f7f2ea;
+      --ink: #161414;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+
+    /* Two-column layout on wide screens, stacked on phones */
+    .page {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+    }
+
+    /* Left: brick-red panel with the business name */
+    .brand {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(2rem, 5vw, 4rem);
+      background: var(--brick);
+      color: var(--cream);
+      border-top: 10px solid var(--ink);
+    }
+
+    /* LOGO: when the image is ready, add it inside .brand above the h1, e.g.
+       <img class="logo" src="logo.png" alt="Little House Studio logo">  */
+    .logo {
+      display: block;
+      width: 88px;
+      height: auto;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      margin: auto 0;
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(2.75rem, 7vw, 5.5rem);
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+    }
+
+    .tagline {
+      margin: 2rem 0 0;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+
+    /* Right: bio and links */
+    .content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(2rem, 6vw, 5rem);
+    }
+
+    .content-inner {
+      max-width: 30rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 1rem;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--brick);
+    }
+
+    .bio p { margin: 0; }
+    .bio p + p { margin-top: 1rem; }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2.5rem;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border: 2px solid var(--ink);
+      font-weight: 500;
+      font-size: 0.9375rem;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .button-primary {
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .button-primary:hover {
+      background: var(--brick);
+      border-color: var(--brick);
+    }
+
+    .button-secondary {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .button-secondary:hover {
+      background: var(--ink);
+      color: var(--cream);
+    }
+
+    .button:focus-visible {
+      outline: 3px solid var(--brick);
+      outline-offset: 3px;
+    }
+
+    .arrow {
+      transition: transform 0.2s ease;
+    }
+
+    .button:hover .arrow {
+      transform: translateX(3px);
+    }
+
+    footer {
+      margin-top: 4rem;
+      font-size: 0.8125rem;
+      color: rgba(22, 20, 20, 0.55);
+    }
+
+    @media (max-width: 760px) {
+      .page { grid-template-columns: 1fr; }
+      .brand { padding-top: 3.5rem; padding-bottom: 2.5rem; }
+      h1 { margin: 0; font-size: clamp(3rem, 15vw, 4.5rem); }
+      footer { margin-top: 3rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .button, .arrow { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <header class="brand">
+      <!-- Logo goes here later (see .logo in the styles above) -->
+      <h1>Little<br>House<br>Studio</h1>
+      <p class="tagline">Hand-carved linocut prints</p>
+    </header>
+
+    <main class="content">
+      <div class="content-inner">
+        <p class="eyebrow">About the artist</p>
+
+        <div class="bio">
+          <p>AJ Proctor is a self-taught printmaker and mixed-media artist based in Guelph, Ontario.</p>
+          <p>She works from her home studio, lovingly dubbed Little House Studio, creating art that celebrates the familiar and everyday life.</p>
+        </div>
+
+        <nav class="links" aria-label="Find Little House Studio online">
+          <a class="button button-primary" href="https://www.etsy.com/ca/shop/LittleHouseStudioCA" target="_blank" rel="noopener">
+            Shop on Etsy <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="button button-secondary" href="https://www.instagram.com/littlehousestudioca" target="_blank" rel="noopener">
+            Follow on Instagram <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </nav>
+
+        <footer>&copy; 2026 Little House Studio</footer>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
